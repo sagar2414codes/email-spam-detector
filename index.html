@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Spam Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🛡️ Email Spam Detector By TSA </h1>
+        <p class="subtitle">Advanced ML-powered spam detection using Naive Bayes classification</p>
+
+        <div class="input-section">
+            <label for="emailText">Enter email text to analyze:</label>
+            <textarea id="emailText" placeholder="Paste your email content here..."></textarea>
+        </div>
+
+        <div class="button-group">
+            <button class="analyze-btn" onclick="analyzeEmail()">Analyze Email</button>
+            <button class="clear-btn" onclick="clearAll()">Clear</button>
+        </div>
+
+        <div class="loading" id="loading">Analyzing...</div>
+        <div class="result" id="result"></div>
+
+        <div class="examples">
+            <h2>Try Example Emails:</h2>
+            <div class="example-buttons">
+                <button class="example-btn" onclick="loadExample(0)">💰 Prize Winner Notification</button>
+                <button class="example-btn" onclick="loadExample(1)">📧 Meeting Confirmation</button>
+                <button class="example-btn" onclick="loadExample(2)">💊 Pharmaceutical Offer</button>
+                <button class="example-btn" onclick="loadExample(3)">📅 Project Update</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
